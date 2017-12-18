@@ -1,4 +1,4 @@
-[Vim Cheat Sheet](https://vim.rtorr.com/)
+[Vim Cheat Sheet](https://vim.rtorr.com/) && [Vim Commands Cheat Sheet](http://www.fprintf.net/vimCheatSheet.html)
 
 [Getting Started with Vim](https://www.sitepoint.com/getting-started-vim/)
 
