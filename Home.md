@@ -1,5 +1,8 @@
 Welcome to the dotfiles wiki!
 
+[[Useful links]]
+
+
 ## Favorite colorschemes http://chriskempson.com/projects/base16/
 * base16-tomorrow-night
 * base16-railscasts
