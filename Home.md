@@ -11,6 +11,7 @@ Welcome to the dotfiles wiki!
 
 ## Favorite colorschemes https://github.com/flazz/vim-colorschemes
 * codeschool
+* gruvbox && `set bg=dark`
 * oxeded
 * base16-railscasts
 * lucius
