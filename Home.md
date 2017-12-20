@@ -54,6 +54,7 @@ Welcome to the dotfiles wiki!
 * farout
 * fahrenheit
 * orbital
+* [gotham](https://github.com/whatyouhide/vim-gotham)
 
 ## Other color shemes
 * [synthwave.vim](https://github.com/exitface/synthwave.vim)
