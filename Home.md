@@ -54,3 +54,6 @@ Welcome to the dotfiles wiki!
 * farout
 * fahrenheit
 * orbital
+
+## Other color shemes
+* synthwave.vim https://github.com/exitface/synthwave.vim
