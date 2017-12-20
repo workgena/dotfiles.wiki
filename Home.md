@@ -1,6 +1,6 @@
 Welcome to the dotfiles wiki!
 
-[[Vim articles, cheet sheets, tutorials]]
+[[Vim articles, cheat sheets, tutorials]]
 
 
 ## Favorite colorschemes http://chriskempson.com/projects/base16/
