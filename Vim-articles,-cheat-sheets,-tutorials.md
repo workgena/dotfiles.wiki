@@ -4,4 +4,4 @@
 
 [Effective Rails Development with Vim](https://www.sitepoint.com/effective-rails-development-vim/)
 
-[VIM Adventures - Learn VIM while playing a game](https://vim-adventures.com/)
+[VIM Adventures](https://vim-adventures.com/) - Learn VIM while playing a game
