@@ -3,13 +3,13 @@ Welcome to the dotfiles wiki!
 [[Vim articles, cheat sheets, tutorials]]
 
 
-## Favorite colorschemes http://chriskempson.com/projects/base16/
+## Favorite color schemes http://chriskempson.com/projects/base16/
 * base16-tomorrow-night
 * base16-railscasts
 * base16-ocean
 * base16-oceanicnext
 
-## Favorite colorschemes https://github.com/flazz/vim-colorschemes
+## Favorite color schemes https://github.com/flazz/vim-colorschemes
 * codeschool
 * gruvbox `:set bg=dark`
 * oxeded
@@ -54,8 +54,8 @@ Welcome to the dotfiles wiki!
 * termschool
 * [gotham](https://github.com/whatyouhide/vim-gotham)
 
-## Other color shemes
+## Other color schemes
 * [synthwave.vim](https://github.com/exitface/synthwave.vim)
-* farout
-* fahrenheit
-* orbital
+* [farout](https://github.com/fcpg/vim-farout)
+* [fahrenheit](https://github.com/fcpg/vim-fahrenheit)
+* [orbital](https://github.com/fcpg/vim-orbital)
