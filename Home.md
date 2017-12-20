@@ -16,7 +16,7 @@ Welcome to the dotfiles wiki!
 * base16-railscasts
 * lucius
 * corporation
-* seoul256 " https://github.com/junegunn/seoul256.vim " let g:seoul256_background = 233
+* [seoul256](https://github.com/junegunn/seoul256.vim) `let g:seoul256_background = 233`
 * jelleybeans
 * xoria256
 * oceanblack
@@ -56,4 +56,4 @@ Welcome to the dotfiles wiki!
 * orbital
 
 ## Other color shemes
-* synthwave.vim https://github.com/exitface/synthwave.vim
+* [synthwave.vim](https://github.com/exitface/synthwave.vim)
