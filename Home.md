@@ -51,10 +51,11 @@ Welcome to the dotfiles wiki!
 * tender
 * spring-night
 * iceberg
-* farout
-* fahrenheit
-* orbital
+* termschool
 * [gotham](https://github.com/whatyouhide/vim-gotham)
 
 ## Other color shemes
 * [synthwave.vim](https://github.com/exitface/synthwave.vim)
+* farout
+* fahrenheit
+* orbital
